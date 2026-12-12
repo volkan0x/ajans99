@@ -54,7 +54,7 @@ export const websiteProjectsGalleryPhotos: GalleryPhoto[] = [
   {
     src: mediaUrls.driveVideo2,
     alt: "Sosyal medya influencer içerik videosu",
-    title: "Sosyal Medya İçerikleri",
+    title: "¡",
     description: "Instagram & TikTok Reels",
     tags: ["Video"],
     aspect: "square",

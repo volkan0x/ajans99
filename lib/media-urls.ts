@@ -47,7 +47,6 @@ export const mediaUrls = {
   bentogridItem: `${BLOB_BASE}/bentogrid-item-492.mp4`,
   googleDriveVideo: `${BLOB_BASE}/video/google-drive-video.mp4`,
   driveVideo2: `${BLOB_BASE}/video/drive-video-2.mp4?v=1`,
-  driveVideo3: `${BLOB_BASE}/video/drive-video-3.mp4?v=1`,
   blockchain: `${BLOB_BASE}/Blockchain.webm`,
 
   // Video Posters (first frame thumbnails for faster perceived loading)
@@ -75,7 +74,7 @@ export const mediaUrls = {
     finalVideo: `${BLOB_BASE}/final_video.webp`,
     theKreatif: `${BLOB_BASE}/TheKreatif.webp`,
     theKreatif2: `${BLOB_BASE}/TheKreatif2.webp`,
-    aradiginFirma: `${BLOB_BASE}/AradiginFirma_v2_20sec.webm¡™`,
+    aradiginFirma: `/AradiginFirma_v2_3sec.webp`,
     paparinho: `${BLOB_BASE}/Paparinho.webp`,
     arsaCompressed: `${BLOB_BASE}/arsa_compressed.webp`,
   },
